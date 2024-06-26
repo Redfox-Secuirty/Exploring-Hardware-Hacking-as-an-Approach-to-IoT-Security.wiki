@@ -91,14 +91,17 @@ RAM, widely utilized in PCs and embedded systems, stores code and data during ru
 [Anyka](http://www.anyka.com/en/default.aspx) (ANYKA and Samsung SDRAM)
 
 ![image](https://github.com/Redfox-Secuirty/Exploring-Hardware-Hacking-as-an-Approach-to-IoT-Security/assets/173128884/0a35a8a8-a444-4550-bf5c-354237b6a112)
+
 ![image](https://github.com/Redfox-Secuirty/Exploring-Hardware-Hacking-as-an-Approach-to-IoT-Security/assets/173128884/c234885a-247d-458f-a397-d8dec027dd27)
 
 Datasheet for SDRAM – [K4S281632K Datasheet(PDF) – Samsung semiconductor (alldatasheet.com)](https://www.alldatasheet.com/datasheet-pdf/pdf/347875/SAMSUNG/K4S281632K.html). The figure below is a PCB that has various components. Let’s explore one by one and the function of each.
 
 ![image](https://github.com/Redfox-Secuirty/Exploring-Hardware-Hacking-as-an-Approach-to-IoT-Security/assets/173128884/3b957308-49a9-4883-9766-2f82534c34c1)
+
 ![image](https://github.com/Redfox-Secuirty/Exploring-Hardware-Hacking-as-an-Approach-to-IoT-Security/assets/173128884/488156e4-0150-4aaa-b92b-822d7b745276)
 
 ![image](https://github.com/Redfox-Secuirty/Exploring-Hardware-Hacking-as-an-Approach-to-IoT-Security/assets/173128884/0411b050-e25e-44b2-b2d9-f6b1c3e521a8)
+
 ![image](https://github.com/Redfox-Secuirty/Exploring-Hardware-Hacking-as-an-Approach-to-IoT-Security/assets/173128884/091dc0a3-44c6-4533-9ebf-9187e455b599)
 
 TD1410 is a monolithic step-down switch mode regulator with a fixed frequency of 380 KHz and an integrated internal Power MOSFET. The storage allocation is designated for the Memory Card slot on the right side.
